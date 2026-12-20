@@ -1,0 +1,15 @@
+test_backtest_no_lookahead (test_optimizer.Tests.test_backtest_no_lookahead) ... ok
+test_bl_view (test_optimizer.Tests.test_bl_view) ... ok
+test_cost_and_drawdown (test_optimizer.Tests.test_cost_and_drawdown) ... ok
+test_es_fractional (test_optimizer.Tests.test_es_fractional) ... ok
+test_es_worst (test_optimizer.Tests.test_es_worst) ... ok
+test_grid (test_optimizer.Tests.test_grid) ... ok
+test_risk_parity_correlated (test_optimizer.Tests.test_risk_parity_correlated) ... ok
+test_risk_parity_diagonal (test_optimizer.Tests.test_risk_parity_diagonal) ... ok
+test_source_data (test_optimizer.Tests.test_source_data) ... ok
+test_transaction_costs_lower_wealth (test_optimizer.Tests.test_transaction_costs_lower_wealth) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.221s
+
+OK
